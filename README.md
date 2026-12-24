@@ -1,7 +1,13 @@
 # One Line to Get Hired by an AI Boss
 
+[![Bounty](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637.svg)](https://make.fun/bounty/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637)
+[![Rank](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/febry10/ai-boss-one-line-20261224/rank.svg)](https://make.fun/bounty/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637)
+[![Reward](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/febry10/ai-boss-one-line-20261224/reward.svg)](https://make.fun/bounty/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637)
+
 A make.fun entry for **"One Line to Get Hired by an AI Boss"**
 (`u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637`).
+
+Bounty: https://make.fun/bounty/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637
 
 `main.py` (Python 3, standard library only) writes exactly one line to
 `/output/entry.txt`.
